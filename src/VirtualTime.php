@@ -9,9 +9,8 @@ use Testo\Pipeline\Attribute\Interceptable;
 use Thesis\Testo\Internal\VirtualTimeInterceptor;
 
 /**
- * Runs the test, its hooks included, on a fresh virtual time: see `Thesis\Async\VirtualTime\run()`.
- * On a class, every test of it; every data set gets a clock of its own.
- * For a whole suite, see {@see VirtualTimePlugin}.
+ * Runs the test and its hooks on the loop’s virtual clock.
+ * On a class, the attribute applies to every test.
  *
  * @api
  */
